@@ -1,0 +1,17 @@
+AKILLI TOPLAMA ROTASI - TELEFONA KURULUM
+
+1. Bu ZIP dosyasini acin. Icindeki 5 dosyayi ayni klasorde tutun.
+2. GitHub hesabinizla yeni bir PUBLIC repository olusturun (ornek: toplama-rotasi).
+3. index.html, manifest.webmanifest, sw.js, icon-192.png ve icon-512.png dosyalarini repository ana dizinine yukleyin.
+4. Repository > Settings > Pages > Build and deployment > Deploy from a branch > main / (root) > Save.
+5. GitHub Pages'in verdigi HTTPS adresini telefonunuzda acin.
+6. Android Chrome: menu > Uygulamayi yukle veya Ana ekrana ekle.
+   iPhone Safari: Paylas > Ana Ekrana Ekle.
+
+NOTLAR
+- Uygulama dosyalarini telefona kopyalayip dogrudan acmak PWA kurulumu saglamaz; HTTPS yayini gerekir.
+- Adresler her cihazda ayri tutulur. Ortak veritabani yoktur.
+- Google Maps navigasyonu internet gerektirir; uygulama arayuzu onceki ziyaretten sonra cevrimdisi acilabilir.
+- Rota optimizasyonu yoktur; duraklar listedeki sirayla aktarilir.
+- Rota 4 hedeflik bolumlere ayrilir; Google Maps'in cihaz/urun limitleri degisebilir.
+- GitHub Pages herkese acik statik yayin yapar. Hassas adresleri kodun icine gommeden, uygulamadan ekleyin.
